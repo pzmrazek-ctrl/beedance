@@ -966,7 +966,7 @@ function paintPanel(){const sw=(t)=>SW.map(c=>`<button class="c${teamCol(t).toLo
  const pk=(k,lb,def)=>`<div class="row"><span class="lb">${lb}${pal[k]?'':' <small>(auto)</small>'}</span><input type="color" data-k="${k}" value="${pal[k]||def}" aria-label="${lb}"><button class="sm" data-reset="${k}"${pal[k]?'':' disabled'}>Auto</button></div>`;
  const bd=pal.bg?'':bgDef;
  $('pp').innerHTML=`<h2>Farby<button class="x" id="ppx" aria-label="Zavrieť">×</button></h2>
- <h3>Vzhľad hry</h3><div class="row" role="group" aria-label="Vzhľad hry"><button class="sm sk${SKIN==='bee'?' on':''}" data-skin="bee" aria-pressed="${SKIN==='bee'}">🐝 Včelí</button><button class="sm sk${SKIN==='xmas'?' on':''}" data-skin="xmas" aria-pressed="${SKIN==='xmas'}">🎄 Vianočný</button></div>
+ <h3>Vzhľad hry</h3><div class="row" role="group" aria-label="Vzhľad hry"><button class="sm sk${SKIN==='bee'?' on':''}" data-skin="bee" aria-pressed="${SKIN==='bee'}">🐝 Základný</button><button class="sm sk${SKIN==='xmas'?' on':''}" data-skin="xmas" aria-pressed="${SKIN==='xmas'}">🎄 Vianočný</button></div>
   <h3>Horný tím – ${NAME.A}</h3><div class="row">${sw('A')}<input type="color" data-t="A" value="${teamCol('A')}" aria-label="Vlastná farba horného tímu"></div>
  <h3>Dolný tím – ${NAME.B}</h3><div class="row">${sw('B')}<input type="color" data-t="B" value="${teamCol('B')}" aria-label="Vlastná farba dolného tímu"></div>
  <div id="pw"></div>

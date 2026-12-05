@@ -58,8 +58,13 @@ button.main{background:var(--mb);color:var(--mf);font-weight:700;border-color:va
 @media (prefers-reduced-motion:reduce){.wing,.pl,#hl{animation:none}}
 button:focus-visible,select:focus-visible{outline:3px solid #e0a800}
 details{font-size:.9rem;color:var(--mut)}summary{padding:2px;cursor:pointer}
+#ft{position:relative}#pzo{position:absolute;right:0;top:0;min-height:0;min-width:0;padding:2px 4px;border:0;background:none;color:var(--mut);font-size:.9rem;line-height:normal;cursor:pointer}
+#pzp{display:none;gap:6px}main.pz #pzp{display:grid;grid-template-columns:repeat(6,1fr)}main.pz .btns{display:none}
+#pzp .pzh{grid-column:1/7;display:flex;justify-content:space-between;align-items:baseline;font-size:.85rem;color:var(--fg)}#pzp .pzh span{color:var(--mut);font-size:.8rem}
+#pzt{grid-column:1/7;font-size:.8rem;line-height:1.25;color:var(--mut);min-height:2.5em}
+#pzp button{font-size:.85rem}#pzr,#pzh,#pzv{grid-column:span 2}#pzsh{grid-column:span 3}#pzx{grid-column:span 6}#pzp.sh #pzx{grid-column:span 3}#pzp button:disabled{opacity:.45;cursor:default}
 details .rb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-height:65dvh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:4px 14px 12px;box-shadow:0 8px 30px rgba(0,0,0,.3);z-index:5}
-@media (orientation:landscape) and (min-width:640px){main,main.two{grid-template-columns:minmax(0,1fr) clamp(250px,34vw,360px);grid-template-rows:auto auto auto auto auto auto 1fr;column-gap:16px;align-content:start}#bw{grid-column:1;grid-row:1/8}.bar{margin-bottom:0}.top,.bar,#t2,#stat,#msg,.btns,details{grid-column:2}details .rb{left:auto;width:min(420px,60vw)}}
+@media (orientation:landscape) and (min-width:640px){main,main.two{grid-template-columns:minmax(0,1fr) clamp(250px,34vw,360px);grid-template-rows:auto auto auto auto auto auto 1fr;column-gap:16px;align-content:start}#bw{grid-column:1;grid-row:1/8}.bar{margin-bottom:0}.top,.bar,#t2,#stat,#msg,.btns,#ft,#pzp{grid-column:2}details .rb{left:auto;width:min(420px,60vw)}}
 @media (max-height:520px){h1{display:none}#msg{min-height:0}}
 @media (max-height:520px) and (orientation:landscape){button,select{min-height:38px}}
 .hx{cursor:pointer}
@@ -123,6 +128,7 @@ html[data-anim="off"] #snow i{animation:none}
 #xs .xp{right:62px;bottom:3px;height:clamp(40px,7vh,66px);aspect-ratio:150/70}
 #xs .xc{right:4px;bottom:3px;height:clamp(54px,10vh,100px);aspect-ratio:70/120}
 :root[data-skin="xmas"] #svg{border-color:transparent}
+:root[data-skin="xmas"] #pzo{padding:2px 12px;border-radius:999px;background:var(--card);color:var(--fg);border:1px solid var(--line)}
 :root[data-skin="xmas"] summary{display:inline-block;padding:2px 12px;border-radius:999px;background:var(--card);color:var(--fg);border:1px solid var(--line)}
 #pp .sk.on{background:var(--mb);color:var(--mf);border-color:var(--mbd);font-weight:700}
 </style></head><body><div id="xs" aria-hidden="true"><svg class="xt" viewBox="0 0 140 420" aria-hidden="true"><defs><linearGradient id="xtg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c6b3e"/><stop offset=".5" stop-color="#2f9b52"/><stop offset="1" stop-color="#14502e"/></linearGradient><radialGradient id="xlg"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect x="62" y="388" width="16" height="30" fill="#5a3416"/><polygon points="70,30 104,120 36,120" fill="url(#xtg)" stroke="#0e3b24" stroke-width="1.6" stroke-linejoin="round"/><path d="M51 112Q70 96 89 112" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/><polygon points="70,88 116,200 24,200" fill="url(#xtg)" stroke="#0e3b24" stroke-width="1.6" stroke-linejoin="round"/><path d="M45 192Q70 176 95 192" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/><polygon points="70,166 126,292 14,292" fill="url(#xtg)" stroke="#0e3b24" stroke-width="1.6" stroke-linejoin="round"/><path d="M39 284Q70 268 101 284" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/><polygon points="70,250 136,392 4,392" fill="url(#xtg)" stroke="#0e3b24" stroke-width="1.6" stroke-linejoin="round"/><path d="M34 384Q70 368 106 384" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/><circle cx="46.1" cy="105.1" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="46.1" cy="105.1" r="2.8" fill="#ff4d4d"/><circle cx="54.1" cy="96.3" r="7" fill="#ffd24a" opacity=".35"/><circle cx="54.1" cy="96.3" r="2.8" fill="#ffd24a"/><circle cx="62.0" cy="90.2" r="7" fill="#4da3ff" opacity=".35"/><circle cx="62.0" cy="90.2" r="2.8" fill="#4da3ff"/><circle cx="70.0" cy="88.0" r="7" fill="#6be37a" opacity=".35"/><circle cx="70.0" cy="88.0" r="2.8" fill="#6be37a"/><circle cx="78.0" cy="90.2" r="7" fill="#ff9ad0" opacity=".35"/><circle cx="78.0" cy="90.2" r="2.8" fill="#ff9ad0"/><circle cx="85.9" cy="96.3" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="85.9" cy="96.3" r="2.8" fill="#ff4d4d"/><circle cx="93.9" cy="105.1" r="7" fill="#ffd24a" opacity=".35"/><circle cx="93.9" cy="105.1" r="2.8" fill="#ffd24a"/><circle cx="37.7" cy="185.1" r="7" fill="#4da3ff" opacity=".35"/><circle cx="37.7" cy="185.1" r="2.8" fill="#4da3ff"/><circle cx="48.4" cy="176.3" r="7" fill="#6be37a" opacity=".35"/><circle cx="48.4" cy="176.3" r="2.8" fill="#6be37a"/><circle cx="59.2" cy="170.2" r="7" fill="#ff9ad0" opacity=".35"/><circle cx="59.2" cy="170.2" r="2.8" fill="#ff9ad0"/><circle cx="70.0" cy="168.0" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="70.0" cy="168.0" r="2.8" fill="#ff4d4d"/><circle cx="80.8" cy="170.2" r="7" fill="#ffd24a" opacity=".35"/><circle cx="80.8" cy="170.2" r="2.8" fill="#ffd24a"/><circle cx="91.6" cy="176.3" r="7" fill="#4da3ff" opacity=".35"/><circle cx="91.6" cy="176.3" r="2.8" fill="#4da3ff"/><circle cx="102.3" cy="185.1" r="7" fill="#6be37a" opacity=".35"/><circle cx="102.3" cy="185.1" r="2.8" fill="#6be37a"/><circle cx="30.6" cy="277.1" r="7" fill="#ff9ad0" opacity=".35"/><circle cx="30.6" cy="277.1" r="2.8" fill="#ff9ad0"/><circle cx="43.8" cy="268.3" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="43.8" cy="268.3" r="2.8" fill="#ff4d4d"/><circle cx="56.9" cy="262.2" r="7" fill="#ffd24a" opacity=".35"/><circle cx="56.9" cy="262.2" r="2.8" fill="#ffd24a"/><circle cx="70.0" cy="260.0" r="7" fill="#4da3ff" opacity=".35"/><circle cx="70.0" cy="260.0" r="2.8" fill="#4da3ff"/><circle cx="83.1" cy="262.2" r="7" fill="#6be37a" opacity=".35"/><circle cx="83.1" cy="262.2" r="2.8" fill="#6be37a"/><circle cx="96.2" cy="268.3" r="7" fill="#ff9ad0" opacity=".35"/><circle cx="96.2" cy="268.3" r="2.8" fill="#ff9ad0"/><circle cx="109.4" cy="277.1" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="109.4" cy="277.1" r="2.8" fill="#ff4d4d"/><circle cx="23.6" cy="377.1" r="7" fill="#ffd24a" opacity=".35"/><circle cx="23.6" cy="377.1" r="2.8" fill="#ffd24a"/><circle cx="39.1" cy="368.3" r="7" fill="#4da3ff" opacity=".35"/><circle cx="39.1" cy="368.3" r="2.8" fill="#4da3ff"/><circle cx="54.5" cy="362.2" r="7" fill="#6be37a" opacity=".35"/><circle cx="54.5" cy="362.2" r="2.8" fill="#6be37a"/><circle cx="70.0" cy="360.0" r="7" fill="#ff9ad0" opacity=".35"/><circle cx="70.0" cy="360.0" r="2.8" fill="#ff9ad0"/><circle cx="85.5" cy="362.2" r="7" fill="#ff4d4d" opacity=".35"/><circle cx="85.5" cy="362.2" r="2.8" fill="#ff4d4d"/><circle cx="100.9" cy="368.3" r="7" fill="#ffd24a" opacity=".35"/><circle cx="100.9" cy="368.3" r="2.8" fill="#ffd24a"/><circle cx="116.4" cy="377.1" r="7" fill="#4da3ff" opacity=".35"/><circle cx="116.4" cy="377.1" r="2.8" fill="#4da3ff"/><circle cx="52" cy="70" r="5.5" fill="#e5384a" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="88" cy="140" r="5.5" fill="#ffd24a" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="40" cy="220" r="5.5" fill="#4da3ff" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="100" cy="230" r="5.5" fill="#e5384a" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="64" cy="330" r="5.5" fill="#ffd24a" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="96" cy="350" r="5.5" fill="#4da3ff" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/><circle cx="70" cy="22" r="20" fill="#ffd24a" opacity=".3"/><polygon points="70,4 74,16 87,16.5 77,24.5 80.5,37 70,29.5 59.5,37 63,24.5 53,16.5 66,16" fill="#ffd24a" stroke="#c98a10" stroke-width="1"/></svg><svg class="xh" viewBox="0 0 170 330" aria-hidden="true"><defs><radialGradient id="xwg"><stop offset="0" stop-color="#ffd36b" stop-opacity=".55"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient></defs>
@@ -212,13 +218,14 @@ html[data-anim="off"] #snow i{animation:none}
 <div class="btns"><button class="main" id="end">Ukončiť ťah</button><button id="undo">Zrušiť ťah</button><button id="new">Nová hra</button>
 <select id="pl" aria-label="Počet hráčov"><option value="v">PC: 1 – veľmi ľahký</option><option value="e">PC: 2 – ľahký</option><option value="m">PC: 3 – stredný</option><option value="t">PC: 4 – ťažký</option><option value="h">PC: 5 – expert</option><option value="2">Dvaja hráči</option><option value="o">Online hra</option></select>
 <select id="bsz" aria-label="Veľkosť plochy"><option value="3">3 vs 3</option><option value="4">4 vs 4</option></select></div>
+<div id="pzp"><div class="pzh"><b id="pzn"></b><span id="pzs2"></span></div><div id="pzt" role="status" aria-live="polite"></div><button id="pzr" type="button">Znova</button><button id="pzh" type="button">Tip</button><button id="pzv" type="button">Riešenie</button><button id="pzsh" type="button" hidden>Zdieľať výsledok</button><button id="pzx" type="button">Späť do hry</button></div>
 <div id="pp" role="dialog" aria-label="Farby" hidden></div>
 <div id="od" role="dialog" aria-label="Online hra" hidden></div>
-<details><summary>Pravidlá</summary><div class="rb">
+<div id="ft"><details><summary>Pravidlá</summary><div class="rb">
 <p>Hra podľa pravidiel stolovej hry Playball od vydavateľstva Border Line Editions.</p>
 <p>Ťah: 1 až 3 pohyby (v prvom ťahu sady len 2). Pohyb = krok na susedné voľné políčko alebo skok cez jedného či viacerých susedných hráčov na prvé voľné políčko v tom smere (ak tam nie je, hráč sa odrazí späť). Skok sa počíta ako jeden pohyb.</p>
 <p>Lopta: hráč ju získa, keď vstúpi na jej políčko alebo preskočí hráča, ktorý ju nesie. Prihrávky sú neobmedzené, nie sú pohyb a idú v priamej línii bez súperovho hráča v ceste.</p>
-<p>Políčka s bodkou môžeš len prejsť, ťah na nich skončiť nesmieš. Do súperovej koncovej zóny môže hráč len s loptou – to je gól. Počas ťahu musíš urobiť aspoň jeden zmysluplný pohyb. Vyhráva prvý tím s troma gólmi. Po góle začína tím, ktorý ho dostal. Plochu si môžeš zvoliť: 3 vs 3 alebo 4 vs 4 hráči na tím.</p><p><b>Počítač:</b> ľahký často robí chyby a občas prehliadne gól, stredný hrá solídne, ťažký a expert navyše bránia: rátajú aj so súperovou odpoveďou, držia hráčov za loptou a nenechajú ti voľnú gólovú šancu. Úroveň vyberieš v rozbaľovacom zozname vedľa tlačidla Nová hra.</p><p><b>Rozšírená plocha:</b> v nastaveniach (ikona palety) ju zapneš prepínačom. Hrá sa so 4 hráčmi na každej strane na väčšej ploche, pravidlá ostávajú rovnaké. Zmena plochy spustí novú hru.</p><p><b>Pridať na plochu:</b> iPhone – Zdieľať → Pridať na plochu. Android – menu ⋮ → Pridať na plochu alebo Inštalovať aplikáciu.</p><button id="inst" hidden>Inštalovať aplikáciu</button> <button onclick="this.closest('details').open=false">Zavrieť</button><p><b>Online:</b> v54</p></div></details>
+<p>Políčka s bodkou môžeš len prejsť, ťah na nich skončiť nesmieš. Do súperovej koncovej zóny môže hráč len s loptou – to je gól. Počas ťahu musíš urobiť aspoň jeden zmysluplný pohyb. Vyhráva prvý tím s troma gólmi. Po góle začína tím, ktorý ho dostal. Plochu si môžeš zvoliť: 3 vs 3 alebo 4 vs 4 hráči na tím.</p><p><b>Počítač:</b> ľahký často robí chyby a občas prehliadne gól, stredný hrá solídne, ťažký a expert navyše bránia: rátajú aj so súperovou odpoveďou, držia hráčov za loptou a nenechajú ti voľnú gólovú šancu. Úroveň vyberieš v rozbaľovacom zozname vedľa tlačidla Nová hra.</p><p><b>Rozšírená plocha:</b> v nastaveniach (ikona palety) ju zapneš prepínačom. Hrá sa so 4 hráčmi na každej strane na väčšej ploche, pravidlá ostávajú rovnaké. Zmena plochy spustí novú hru.</p><p><b>Denné puzzle:</b> každý deň nová pozícia, rovnaká pre všetkých. Cieľom je skórovať za jeden ťah (3 pohyby, prihrávky sú zadarmo). Puzzle sa dá vyriešiť len s prihrávkou alebo so skokom cez aspoň dvoch hráčov naraz. Spustíš ho nápisom Denné puzzle vedľa nápisu Pravidlá, rozohraná hra sa uchová. Puzzle sa vždy hrá na ploche 3 vs 3.</p><p><b>Pridať na plochu:</b> iPhone – Zdieľať → Pridať na plochu. Android – menu ⋮ → Pridať na plochu alebo Inštalovať aplikáciu.</p><button id="inst" hidden>Inštalovať aplikáciu</button> <button onclick="this.closest('details').open=false">Zavrieť</button><p><b>Online:</b> v54</p></div></details><button id="pzo" type="button">Denné puzzle</button></div>
 </main>
 <script>
 const R=34,S=Math.sqrt(3)/2,NS='http://www.w3.org/2000/svg';
@@ -234,7 +241,7 @@ const valid=(c,y)=>c>=0&&c<=CM&&y>=0&&y<=YM&&(c%2?y%2===0:y%2===1);
 const isDot=(c,y)=>DOT.has(c+','+y);
 const oppZone=(t,c,y)=>c%2===1&&y===(t==='A'?YM:0);
 const px=(c,y)=>[(c*1.5+1)*R,(y*S+1)*R];
-let P,ball,turn,left,moved,first,sel,snap,score,over,msg,gen=0,aiBusy=false,pausing=false;let SKIN='bee';try{if(localStorage.getItem('pbSkin')==='xmas')SKIN='xmas'}catch(e){}document.documentElement.dataset.skin=SKIN;
+let P,ball,turn,left,moved,first,sel,snap,score,over,msg,gen=0,aiBusy=false,pausing=false;let PZ=null;let SKIN='bee';try{if(localStorage.getItem('pbSkin')==='xmas')SKIN='xmas'}catch(e){}document.documentElement.dataset.skin=SKIN;
 const DEF={A:'#ff4d79',B:'#4d9bff'};
 let pal={};try{pal=JSON.parse(localStorage.getItem('pbPal'))||{}}catch(e){pal={}}
 const HEXOK=h=>typeof h==='string'&&/^#[0-9a-f]{6}$/i.test(h);for(const k of['A','B','bg','cell','line'])if(pal[k]&&!HEXOK(pal[k]))delete pal[k];
@@ -529,14 +536,14 @@ function danceFrame(now){const dt=Math.min(100,now-(danceLastT||now)),r=rm(),W=R
   if(d.ph==='walk'){d.fx=x;d.fy=y}
   v.x=x;v.y=y;v.l=0;v.s=1;v.rot+=shortest(tg-v.rot)*(1-Math.exp(-dt/(d.ph==='walk'?120:35)));v.rotT=v.rot})}
 function goal(t,gc,gy,dl){score[t]++;
- const g=gen,win=score[t]>=3;sel=null;
+ const g=gen,win=score[t]>=3||!!PZ;sel=null;
  setTimeout(()=>{if(g===gen)clap()},dl);fxGoal(t,gc,gy,dl);
  if(win)setTimeout(()=>{if(g!==gen)return;sendHome(t==='A'?'B':'A');startDance(t,g,gc,gy)},dl);else spinTeam(t,gc,gy,dl);
- if(win){over=true;msg='Gól! '+NAME[t]+' tím vyhráva. Hru spustíš tlačidlom Nová hra.'}
+ if(win){over=true;msg='Gól! '+NAME[t]+' tím vyhráva. Hru spustíš tlačidlom Nová hra.';if(PZ)pzSolved()}
  else{const o=t==='A'?'B':'A';pausing=true;msg='Gól pre '+NAME[t]+' tím! Začína '+NAME[o].toLowerCase()+' tím (2 pohyby).';
   setTimeout(()=>{if(g!==gen)return;setup(o,true);pausingReset=true;msg='Začína '+NAME[o].toLowerCase()+' tím (2 pohyby).';render()},dl+(anim?1600:600))}
  render()}
-function click(c,y,f){if(over||pausing||(vsAI()&&turn==='A'&&!f)||(!f&&!olCan()))return;const k=at(c,y);
+function click(c,y,f){if(over||pausing||(PZ&&PZ.auto&&!f)||(vsAI()&&turn==='A'&&!f)||(!f&&!olCan()))return;const k=at(c,y);
  if(sel!==null){
   if(passes(sel).some(m=>m.c===c&&m.y===y)){ball=[c,y];sel=k;msg='Prihrávka.';animBall('pass',true);tap(.6,200);return render()}
   const m=left>0&&moves(sel).find(m=>m.c===c&&m.y===y);
@@ -551,7 +558,7 @@ function click(c,y,f){if(over||pausing||(vsAI()&&turn==='A'&&!f)||(!f&&!olCan())
 gH.addEventListener('click',e=>{const g=e.target.closest('.hx');if(!g)return;const c=+g.dataset.c,y=+g.dataset.y;
  if(isOnl()){if(over||pausing||!olCan())return;click(c,y);olSend({t:'c',c,y});return}
  click(c,y)});
-function endTurn(f){if(over||pausing||(vsAI()&&turn==='A'&&!f)||(!f&&!olCan()))return;
+function endTurn(f){if(PZ||over||pausing||(vsAI()&&turn==='A'&&!f)||(!f&&!olCan()))return;
  if(P.some(p=>p.t===turn&&isDot(p.c,p.y))){msg='Ťah nemôžeš skončiť na políčku s bodkou.';return render()}
  const same=P.every((p,i)=>p.c===snap.P[i].c&&p.y===snap.P[i].y)&&ball[0]===snap.ball[0]&&ball[1]===snap.ball[1];
  if(!moved||same){msg='Musíš urobiť aspoň jeden zmysluplný pohyb – rozloženie nesmie ostať ako na začiatku ťahu.';return render()}
@@ -616,7 +623,7 @@ function fxGoal(t,gc,gy,dl){clearFx();if(!anim)return;const r=rm(),t0=performanc
  fx.push({t0,d:r?1500:1400,els:ps.map(q=>q.e),upd(u){const T=u*(r?1.5:1.4);ps.forEach(q=>{const lt=clamp(T*1000/q.life,0,1),k=4,dd=q.sp*(1-Math.exp(-k*T))/k;
    q.e.setAttribute('cx',(gx+Math.cos(q.an)*dd).toFixed(1));q.e.setAttribute('cy',(gyy+Math.sin(q.an)*dd).toFixed(1));
    q.e.setAttribute('r',(q.sz*(1-lt*.7)).toFixed(2));q.e.setAttribute('opacity',(lt>=1?0:(1-lt)*(r?.7:1)).toFixed(3))})}})}
-function render(){saveGame();gD.replaceChildren();gL.replaceChildren();
+function render(){saveGame();gD.replaceChildren();gL.replaceChildren();if(PZ)pzRing();
  if(sel!==null){
   if(left>0&&!(vsAI()&&turn==='A')&&olCan())moves(sel).forEach(m=>{const[x,y]=px(m.c,m.y);el('polygon',{points:hexPts(x,y,R*.86),fill:'#ffb300','fill-opacity':.4,stroke:'#ffd54a','stroke-width':2.5},gL)});}
  syncAnim();els.p=[];
@@ -632,7 +639,7 @@ function render(){saveGame();gD.replaceChildren();gL.replaceChildren();
   if(act){const c=teamCol(two?t:turn),[r,g,b]=hexRGB(c);es.background=c;es.borderColor=c;es.color=(.299*r+.587*g+.114*b)>150?'#111':'#fff'}else es.background=es.borderColor=es.color=''}}
  $('A').classList.toggle('on',!over&&!pausing&&turn==='A');$('B').classList.toggle('on',!over&&!pausing&&turn==='B');
  for(const t of['A','B']){const n=!over&&!pausing&&turn===t?left:0;$('m'+t).querySelectorAll('i').forEach((e,k)=>e.classList.toggle('off',k>=n))}
- olUi();fitBar();
+ olUi();fitBar();if(PZ)pzUi();
  if(vsAI()&&turn==='A'&&!over&&!pausing&&!aiBusy){aiBusy=true;const g=gen;setTimeout(()=>{if(g===gen)aiTurn()},anim?470:300)}}
 $('end').onclick=()=>{if(isOnl()){if(over||pausing||!olCan())return;endTurn();olSend({t:'e'});return}if(!dual()||turn==='B')endTurn()};$('undo').onclick=()=>{if(isOnl()){if(over||pausing||!olCan())return;undo();olSend({t:'u'});return}if(!dual()||turn==='B')undo()};$('end2').onclick=()=>{if(turn==='A')endTurn()};$('undo2').onclick=()=>{if(turn==='A')undo()};$('new').onclick=()=>{if(isOnl())return olNew();newGame(true)};$('pl').onchange=()=>{const v=$('pl').value,prev=plPrev;plPrev=v;
  if(v==='o'){olBack=prev;onl.view='idle';onl.err='';olUi();render();olOpen();return}
@@ -785,7 +792,7 @@ $('od').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='odc'){
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('od').hidden)olClose()});
 $('ol').onclick=()=>{if(isOnl()&&!onl.ok)olOpen()};
 
-const DESK=matchMedia('(orientation:landscape) and (min-width:640px)'),dual=()=>$('pl').value==='2'&&!DESK.matches;
+const DESK=matchMedia('(orientation:landscape) and (min-width:640px)'),dual=()=>!PZ&&$('pl').value==='2'&&!DESK.matches;
 DESK.addEventListener('change',()=>{if(P)render()});
 /* Hracia plocha sa roztiahne na celú šírku, ak sa dá: keď na to chýba výška, ukazovateľ skóre sa posunie vyššie. */
 function fitBar(){const m=document.querySelector('main');m.style.removeProperty('--bt');if(DESK.matches||!W)return;
@@ -988,7 +995,7 @@ $('pp').addEventListener('input',e=>{const i=e.target;if(i.type!=='color')return
  for(const t of['A','B']){if(pal[t]&&pal[t].toLowerCase()===DEF[t])delete pal[t]}
  applyPal(true,true,true)});
 $('pp').addEventListener('change',e=>{if(e.target.type==='color')paintPanel()});
-function applyBoard(big,ns){removeFlowers();setBoard(big);setVB();if(!ns)try{localStorage.setItem('pbBig',big?'1':'0')}catch(e){}clearFx();buildBoard();newGame()}
+function applyBoard(big,ns){if(PZ)pzExit();removeFlowers();setBoard(big);setVB();if(!ns)try{localStorage.setItem('pbBig',big?'1':'0')}catch(e){}clearFx();buildBoard();newGame()}
 $('bsz').value=BIG?'4':'3';
 $('bsz').onchange=e=>{const big=e.target.value==='4';
  if(isOnl()){if(onl.role!=='h'||!onl.ok||(!over&&(score.A+score.B>0||moved>0||!first)&&!confirm('Zmena plochy spustí novú hru pre oboch hráčov. Pokračovať?'))){e.target.value=BIG?'4':'3';return}applyBoard(big,true);olSend({t:'n',big:BIG?1:0});return}
@@ -1009,7 +1016,7 @@ applyPal(false);skinTitle();
 
 
 /* Ukladanie rozohranej hry: stav sa ukladá po každej zmene a pri ďalšom spustení sa obnoví */
-function saveGame(){if(isOnl())return;try{if(!P||over){localStorage.removeItem('pbSave');return}
+function saveGame(){if(isOnl()||PZ)return;try{if(!P||over){localStorage.removeItem('pbSave');return}
  const d={v:1,big:BIG,P:P.map(p=>({t:p.t,c:p.c,y:p.y})),ball,turn,left,moved,first,score,snap:{P:snap.P.map(p=>({t:p.t,c:p.c,y:p.y})),ball:snap.ball}};
  if(pausing)d.pend=turn==='A'?'B':'A';
  localStorage.setItem('pbSave',JSON.stringify(d))}catch(e){}}
@@ -1027,6 +1034,111 @@ function loadGame(){try{const d=JSON.parse(localStorage.getItem('pbSave')||'null
  else{P=d.P.map(p=>({...p}));ball=[...d.ball];turn=d.turn;left=d.left;moved=d.moved;first=!!d.first;
   snap={P:d.snap.P.map(p=>({...p})),ball:[...d.snap.ball]};snapVis();msg='Pokračuješ v rozohranej hre.'}
  render();return true}catch(e){return false}}
+/* ===== Denné puzzle: každý deň rovnaká pozícia pre všetkých, cieľom je skórovať za jeden ťah ===== */
+const PZ0=Date.UTC(2026,11,5);
+const pzJ=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
+const pzW=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const pz2=n=>String(n).padStart(2,'0');
+function pzToday(){const d=new Date();return d.getFullYear()+'-'+pz2(d.getMonth()+1)+'-'+pz2(d.getDate())}
+function pzNum(day){const[y,m,d]=day.split('-').map(Number);return Math.max(1,Math.round((Date.UTC(y,m-1,d)-PZ0)/864e5)+1)}
+function pzPrevDay(day){const[y,m,d]=day.split('-').map(Number),t=new Date(Date.UTC(y,m-1,d-1));return t.getUTCFullYear()+'-'+pz2(t.getUTCMonth()+1)+'-'+pz2(t.getUTCDate())}
+const pzDni=n=>n===1?'deň':n>=2&&n<=4?'dni':'dní';
+/*PZGEN*/
+function pzRnd(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function pzHash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function pzCells(y0,y1){const r=[];for(let c=0;c<=CM;c++)for(let y=y0;y<=y1;y++)if(valid(c,y)&&!isDot(c,y))r.push([c,y]);return r}
+/* Hľadanie ako walk(), ale s voliteľným „jednoduchým“ režimom: bez prihrávok a bez skokov cez 2+ hráčov. */
+function pzWalk(T,l0,cb,plain){const seen=new Set(),path=[];let stop=false;
+ function rec(l,np){const key=posKey()+l+np;if(seen.has(key))return;seen.add(key);
+  if(path.length&&cb(false,path)){stop=true;return}
+  for(let i=0;i<P.length&&!stop;i++){const p=P[i];if(p.t!==T)continue;
+   if(l>0)for(const m of moves(i)){if(stop)break;if(plain&&m.jmp.length>1)continue;const oc=p.c,oy=p.y,ob=ball;p.c=m.c;p.y=m.y;if(m.has)ball=[m.c,m.y];
+    path.push({i,c:m.c,y:m.y});
+    if(m.has&&oppZone(T,m.c,m.y)){if(cb(true,path))stop=true}else rec(l-1,np);
+    path.pop();p.c=oc;p.y=oy;ball=ob}
+   if(!plain&&np<2&&!stop)for(const q of passes(i)){const ob=ball;ball=[q.c,q.y];path.push({i,c:q.c,y:q.y});rec(l,np+1);path.pop();ball=ob}}}
+ rec(l0,0)}
+/* Pozícia 3 vs 3: modrý (B) má loptu a musí skórovať presne na tri pohyby (na dva sa nedá), riešení je málo
+   a bez prihrávky alebo skoku cez aspoň dvoch hráčov sa to nedá vôbec. Generovanie je deterministické podľa dátumu. */
+function pzGenOne(seed){const rnd=pzRnd(pzHash(seed)),bc=pzCells(5,YM-1),ac=pzCells(0,YM-4);
+ for(let tries=1;tries<=400;tries++){
+  const used=new Set(),pick=arr=>{for(let k=0;k<50;k++){const q=arr[Math.floor(rnd()*arr.length)],key=q[0]+','+q[1];if(!used.has(key)){used.add(key);return q}}return null};
+  const Q=[];let bad=false;
+  for(let i=0;i<NP&&!bad;i++){const q=pick(bc);if(!q)bad=true;else Q.push({t:'B',c:q[0],y:q[1]})}
+  for(let i=0;i<NP&&!bad;i++){const q=pick(ac);if(!q)bad=true;else Q.push({t:'A',c:q[0],y:q[1]})}
+  if(bad)continue;
+  P=Q;const k=Math.floor(rnd()*NP);ball=[P[k].c,P[k].y];
+  let ok2=false;walk('B',2,g=>{if(g){ok2=true;return true}return false});if(ok2)continue;
+  const fin=new Set();walk('B',3,g=>{if(g)fin.add(posKey());return false});
+  if(fin.size<1||fin.size>6)continue;
+  let easy=false;pzWalk('B',3,g=>{if(g){easy=true;return true}return false},true);if(easy)continue;
+  return{P:P.map(p=>({...p})),ball:[...ball]}}
+ return null}
+function pzGen(day){for(let k=0;k<6;k++){const r=pzGenOne('bee2-'+day+(k?'#'+k:''));if(r)return r}return null}
+/*PZGENEND*/
+function pzSave(){pzW('pbPz',{v:2,d:PZ.day,n:PZ.tries,ok:PZ.ok,rev:PZ.rev,h:PZ.hints})}
+function pzMark(){const st=pzJ('pbPz');$('pzo').textContent='Denné puzzle'+(st&&st.v===2&&st.d===pzToday()&&st.ok?' ✓':'')}
+function pzLoad(glide){gen++;dancing=false;aiBusy=false;pausing=false;fadeFlowers();clearFx();
+ P=PZ.start.P.map(p=>({...p}));ball=[...PZ.start.ball];score={A:0,B:0};over=false;turn='B';left=3;moved=0;first=false;sel=null;snap=copy();
+ PZ.auto=false;PZ.cnt=false;PZ.shown=false;PZ.hl=0;PZ.hlc=null;PZ.note='';
+ if(!glide||!vis.p.length)snapVis();if(glide)pausingReset=true;msg='';render()}
+function pzBoard(big){if(big!==BIG){removeFlowers();setBoard(big);setVB();clearFx();buildBoard()}}
+let pzMem=null;
+function pzOpen(){
+ if(PZ){pzClose();return}
+ if(isOnl()&&onl.role&&!confirm('Opustíš online hru. Pokračovať?'))return;
+ if(isOnl()){const b=olBack&&olBack!=='o'?olBack:'m';$('od').hidden=true;olLeave();$('pl').value=b;plPrev=b}
+ const day=pzToday(),bigBack=BIG;pzBoard(false);
+ const r=pzMem&&pzMem.d===day?pzMem.r:pzGen(day);if(r)pzMem={d:day,r};
+ if(!r){pzBoard(bigBack);if(!loadGame())newGame();return}
+ PZ={day,n:pzNum(day),start:r,sol:null,tries:0,hints:0,ok:false,rev:false,shown:false,hl:0,hlc:null,note:'',cnt:false,auto:false,bigBack,streak:0};
+ const st=pzJ('pbPz');if(st&&st.v===2&&st.d===day){PZ.tries=st.n|0;PZ.ok=!!st.ok;PZ.rev=!!st.rev;PZ.hints=st.h|0}
+ document.querySelector('main').classList.add('pz');
+ pzLoad(!bigBack)}
+function pzExit(){PZ=null;document.querySelector('main').classList.remove('pz');pzMark()}
+function pzClose(){const bigBack=PZ.bigBack;gen++;pzExit();fadeFlowers();pzBoard(bigBack);if(!loadGame())newGame()}
+function pzSol(){if(PZ.sol)return PZ.sol;const b=copy();P=PZ.start.P.map(p=>({...p}));ball=[...PZ.start.ball];let s=null;
+ walk('B',3,(g,path)=>{if(g){s=path.slice();return true}return false});P=b.P;ball=b.ball;PZ.sol=s||[];return PZ.sol}
+function pzHint(){if(over||PZ.auto)return;const s=pzSol();if(!s.length)return;
+ const lv=Math.min(2,(PZ.hl||0)+1);PZ.hints++;pzSave();pzLoad(true);
+ PZ.hl=lv;PZ.hlc=lv>=2?[s[0].c,s[0].y]:null;PZ.note=lv>=2?'Tip: prvý krok vedie na zvýraznené políčko.':'Tip: začni označeným hráčom.';
+ sel=s[0].i;render()}
+function pzShow(){if(PZ.auto)return;
+ if(!PZ.ok&&!PZ.rev&&!confirm('Zobraziť riešenie? Dnešné puzzle sa potom nezapočíta do série.'))return;
+ const s=pzSol();if(!s.length)return;if(!PZ.ok)PZ.rev=true;pzSave();
+ pzLoad(true);PZ.auto=true;PZ.shown=true;const g=gen;let i=0;
+ const step=()=>{if(g!==gen||!PZ||!PZ.auto)return;
+  if(i>=s.length){PZ.auto=false;render();return}
+  const st=s[i++];sel=st.i;click(st.c,st.y,true);setTimeout(step,anim?600:350)};
+ setTimeout(step,anim?700:350)}
+function pzSolved(){if(PZ.auto){PZ.auto=false;return}
+ if(!PZ.ok&&!PZ.rev){PZ.ok=true;const old=pzJ('pbPzS')||{};let n=1;if(old.l===PZ.day)n=old.s||1;else if(old.l===pzPrevDay(PZ.day))n=(old.s||0)+1;pzW('pbPzS',{l:PZ.day,s:n})}
+ pzSave();pzMark()}
+function pzStreak(){const o=pzJ('pbPzS');return o&&o.l===PZ.day?(o.s||1):0}
+function pzShare(){const sk=pzStreak();
+ const t='Bee Dance – Denné puzzle #'+PZ.n+'\n✅ Vyriešené na '+(PZ.tries+1)+'. pokus'+(PZ.hints?' (s tipom)':'')+(sk>1?'\n🔥 Séria: '+sk+' '+pzDni(sk):'')+'\n🐝';
+ const b=$('pzsh'),lab=b.textContent,done=()=>{b.textContent='Skopírované';setTimeout(()=>{b.textContent=lab},1600)};
+ if(navigator.share){navigator.share({text:t}).catch(()=>{})}
+ else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,()=>prompt('Skopíruj výsledok:',t))}
+ else prompt('Skopíruj výsledok:',t)}
+function pzRing(){if(!PZ.hlc||moved||over)return;const[x,y]=px(PZ.hlc[0],PZ.hlc[1]);
+ el('polygon',{points:hexPts(x,y,R*.9),fill:'none',stroke:'#00c2a8','stroke-width':3.5,'stroke-dasharray':'7 5'},gL)}
+function pzUi(){
+ if(!PZ.cnt&&!over&&left===0&&moved>0&&!PZ.auto&&!PZ.ok&&!PZ.rev){PZ.cnt=true;PZ.tries++;pzSave()}else if(left>0)PZ.cnt=false;
+ $('pzn').textContent='Denné puzzle #'+PZ.n;
+ $('pzs2').textContent=PZ.ok?'vyriešené ✓':PZ.tries&&!PZ.rev?'nevyšlo: '+PZ.tries+'×':'';
+ let t;
+ if(over&&PZ.shown)t='Takto sa dalo skórovať. Dnešné puzzle sa nezapočíta do série.';
+ else if(over&&PZ.ok){const sk=pzStreak();t='Vyriešené na '+(PZ.tries+1)+'. pokus'+(PZ.hints?' (s tipom)':'')+'.'+(sk>1?' Séria: '+sk+' '+pzDni(sk)+'.':'')+' Ďalšie puzzle príde zajtra.'}
+ else if(over)t='Vyriešené, ale po zobrazení riešenia sa nezapočíta do série.';
+ else if(left===0)t='Došli ti pohyby a gól nepadol. Stlač Znova.';
+ else if(PZ.note&&!moved)t=PZ.note;
+ else t='Skóruj za jeden ťah (3 pohyby, prihrávky zadarmo). Bez prihrávky alebo skoku cez 2+ hráčov to nejde.'+(PZ.tries&&!PZ.ok&&!PZ.rev?' Pokus '+(PZ.tries+1)+'.':'');
+ $('pzt').textContent=t;
+ $('pzh').disabled=over||PZ.auto;$('pzv').disabled=PZ.auto;
+ $('pzsh').hidden=!PZ.ok;$('pzp').classList.toggle('sh',PZ.ok)}
+$('pzo').onclick=pzOpen;$('pzr').onclick=()=>pzLoad(true);$('pzh').onclick=pzHint;$('pzv').onclick=pzShow;$('pzx').onclick=pzClose;$('pzsh').onclick=pzShare;
+pzMark();addEventListener('focus',pzMark);
 if(!loadGame())newGame();
 {const m=/^#o=([A-Za-z0-9]{6})$/.exec(location.hash);if(m){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
  olBack=$('pl').value;$('pl').value='o';plPrev='o';olUi();render();olOpen();olJoin(m[1])}}
